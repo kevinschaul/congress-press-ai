@@ -1,8 +1,8 @@
 {
   "month": "2026-11",
-  "total_releases": 2011,
+  "total_releases": 2020,
   "matched_releases": 215,
-  "match_rate": 0.10691198408751865,
+  "match_rate": 0.10643564356435643,
   "keyword_counts": {
     "data center": 100,
     "AI": 115,
