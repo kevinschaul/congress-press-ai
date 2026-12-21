@@ -1,11 +1,11 @@
 {
   "month": "2026-12",
-  "total_releases": 3172,
-  "matched_releases": 331,
-  "match_rate": 0.10435056746532156,
+  "total_releases": 3217,
+  "matched_releases": 332,
+  "match_rate": 0.10320174075225365,
   "keyword_counts": {
     "data center": 142,
-    "AI": 206,
+    "AI": 207,
     "artificial intelligence": 112
   },
   "matches": [
@@ -5816,6 +5816,23 @@
         "s bill included many commonsense priorities that we must take up quickly in January, from a pay raise for our troops to language to stop our advanced AI chips from falling into the wrong hands. It also included my bills to improve U.S. supply chain security, reform government non-disclosure agreements"
       ],
       "text": "WASHINGTON, D.C. \u2013 U.S. Senator Chris Coons (D-Del.) released the following statement after voting against reauthorizing the National Defense Authorization Act (NDAA):\n\n\u201cDelawareans and Americans across the nation have made it clear \u2013 they want the war with Iran to end. My colleagues and I proposed many reasonable, compromise paths forward to end offensive military actions against Iran, while supporting our military. In response, the Trump administration refused to negotiate in good faith. Now, Congress will leave Washington with a continuing resolution, no defense authorization, and an unclear path forward on Ukraine all while Americans\u2019 costs are still climbing. This is no way to run our government.\n\n\u201cThis bill included many commonsense priorities that we must take up quickly in January, from a pay raise for our troops to language to stop our advanced AI chips from falling into the wrong hands. It also included my bills to improve U.S. supply chain security, reform government non-disclosure agreements, and promote an end to the destructive war in Sudan. We have a lot to get done in a short period of time to address these pressing concerns. I am already hard at work to ensure we hit the ground running.\u201d"
+    },
+    {
+      "title": "Senator Kim Leads Passage of Critical Export Control Legislation",
+      "date": "2026-12-20",
+      "member": "Andy Kim",
+      "party": "Democrat",
+      "state": "NJ",
+      "chamber": "Senate",
+      "url": "https://www.kim.senate.gov/press_release/senator-kim-leads-passage-of-critical-export-control-legislation/",
+      "keywords_found": [
+        "AI"
+      ],
+      "snippets": [
+        "China.\n\n\u201cI\u2019m proud to have led the passage of the MATCH Act, BLADE Act, and ECRA Penalty Increase Act, and to have helped secure the inclusion of the AI Overwatch Act and Chips Security Act in the package.\n\n\u201cThe Nvidia and Lutnick hearings over the past couple weeks unveiled to Americans that there\u2019s",
+        "Act to modernize U.S. export controls, the BLADE Act to deter malign foreign actors from stealing the proprietary capabilities of America\u2019s frontier AI companies, and the Export Control Reform Act of 2018 (ECRA) Penalty Increase Act to strengthen penalties for individuals and companies that violate U"
+      ],
+      "text": "WASHINGTON, D.C. \u2013 Today, Senator Andy Kim (D-New Jersey), Ranking Member of the Senate Banking Committee\u2019s Subcommittee on National Security and International Trade and Finance, released the following statement after the Senate unanimously passed multiple of his bills to strengthen U.S. export controls:\n\n\u201cThe Senate passed an export controls package that would help safeguard America\u2019s competitive edge in innovation and keep our most advanced technologies out of the hands of our adversaries like China.\n\n\u201cI\u2019m proud to have led the passage of the MATCH Act, BLADE Act, and ECRA Penalty Increase Act, and to have helped secure the inclusion of the AI Overwatch Act and Chips Security Act in the package.\n\n\u201cThe Nvidia and Lutnick hearings over the past couple weeks unveiled to Americans that there\u2019s no time to wait. We need all of these bills, working hand in hand, to protect our national and economic security. I urge the House to pass this package immediately.\u201d\n\nThis Congress, Senator Kim led a series of bipartisan export control bills to safeguard American global competitiveness and national security, including theMATCH Act to modernize U.S. export controls, the BLADE Act to deter malign foreign actors from stealing the proprietary capabilities of America\u2019s frontier AI companies, and the Export Control Reform Act of 2018 (ECRA) Penalty Increase Act to strengthen penalties for individuals and companies that violate U.S. export control laws.\n\nAs a member of the Senate Banking Committee, Senator Kim has pushed to hold the Trump administration accountable, including calling on U.S. Commerce Secretary Howard Lutnick to resign for prioritizing his family and President Trump\u2019s personal profits above America\u2019s national security. Earlier this month, Senator Kim also confronted Nvidia CEO Jensen Huang about how Nvidia\u2019s lack of vetting practices and failures to take seriously U.S. export control laws threaten Americans\u2019 national and economic security.\n\n###"
     }
   ]
 }
