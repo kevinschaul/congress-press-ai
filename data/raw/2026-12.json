@@ -1,12 +1,12 @@
 {
   "month": "2026-12",
-  "total_releases": 3657,
+  "total_releases": 3663,
   "matched_releases": 381,
-  "match_rate": 0.10418375717801477,
+  "match_rate": 0.10401310401310401,
   "keyword_counts": {
     "data center": 155,
-    "AI": 249,
-    "artificial intelligence": 132
+    "artificial intelligence": 132,
+    "AI": 249
   },
   "matches": [
     {
